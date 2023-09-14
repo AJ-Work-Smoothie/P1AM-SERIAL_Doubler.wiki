@@ -31,7 +31,9 @@ I forgot to plug in the power module for the photo, but you get the idea.
 **This code was forked from FACTS Engineering, LLC.**
 
 _MIT License_
+
 _Copyright (c) 2019 FACTS Engineering, LLC_
+
 _Permission is hereby granted, free of charge, to any person obtaining a copy_
 _of this software and associated documentation files (the "Software"), to deal_
 _in the Software without restriction, including without limitation the rights_
