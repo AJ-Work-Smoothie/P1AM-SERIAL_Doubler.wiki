@@ -21,8 +21,10 @@ The power pins are a bit longer than the rest, so use angle cutters to trim the 
 
 ![](https://github.com/AJ-Work-Smoothie/P1AM_4x_Serial/blob/e2e3d06caa49c2a322ea1f571bb7786ce0cdada3/img/shaves.png)
 
-### All put together: 
+### All put together:
+ 
 I forgot to plug in the power module for the photo, but you get the idea. 
+
 ![](https://github.com/AJ-Work-Smoothie/P1AM_4x_Serial/blob/e2e3d06caa49c2a322ea1f571bb7786ce0cdada3/img/assy.png)
 
 ## Legal: 
@@ -48,4 +50,4 @@ _LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,_
 _OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE_
 _SOFTWARE._
 
-**_This code was forked from FACTS Engineering, LLC. I provide zero guarantees or take no responsibility for usage of this library._**
+**This code was forked from FACTS Engineering, LLC. I provide zero guarantees or take no responsibility for usage of their library or any modifications I've made to it.**
