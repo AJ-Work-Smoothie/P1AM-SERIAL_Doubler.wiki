@@ -10,6 +10,7 @@ The adapter board files are in this repository as "P1AM_SerialDoubler_Adapter". 
 ![](https://github.com/AJ-Work-Smoothie/P1AM_4x_Serial/blob/e2e3d06caa49c2a322ea1f571bb7786ce0cdada3/img/back.png)
 
 The power pins are a bit longer than the rest, so use angle cutters to trim the shroud and the pins down to the same height as the other pins. 
+
 ![](https://github.com/AJ-Work-Smoothie/P1AM_4x_Serial/blob/e2e3d06caa49c2a322ea1f571bb7786ce0cdada3/img/shaves.png)
 
 ### All put together: 
