@@ -2,9 +2,9 @@
 
 Sometimes you just need more serial ports! Between modbus, SCPI, ASCII, various baud rates and the like, sometimes you just can't combine different RS232 peripherals and need more physical ports. Fear no more, I've done all of the heavy lifting for you! I've designed a circuit board and modified the code for this library to enable to usage of another P1AM-Serial module expanding the amount of ports from 2 to 4!
 
-Example: My machine uses RS232 for the following thing: 
+Example: My machine uses RS232 for the following things: 
 * Modbus for the CM5-T7W HMI. 
-* Modbus for proprietary circuitry
+* Proprietary communication method similar to modbus for a particular sensor
 * SCPI for a multimeter
 * Two barcode scanners. (these are combined, one uses a prefix "," and the other a "/t" to differentiate between the two.
 
